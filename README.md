@@ -29,3 +29,13 @@ python3 secret_reaper.py --staged --strict
 
 # JSON output for pipelines
 python3 secret_reaper.py . --json
+
+```
+Part of the Reaper Suite
+- [`bloat-reaper`](https://github.com/720-AB/bloat-reaper) — Anti-bloat diff guardrail
+- [`quota-reaper`](https://github.com/720-AB/quota-reaper) — Free-tier LLM swarm & 429 hot-swapper
+- [`ghost-reaper`](https://github.com/720-AB/ghost-reaper) — Orphaned module detector
+- [`secret-reaper`](https://github.com/720-AB/secret-reaper) — Dual-engine secret scanner
+- [`dep-reaper`](https://github.com/720-AB/dep-reaper) — Stdlib-replaceable & duplicate dependency auditor
+- [`mock-reaper`](https://github.com/720-AB/mock-reaper) — Leftover mock/stub/lorem ipsum scanner
+
