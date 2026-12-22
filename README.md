@@ -1,6 +1,6 @@
 # secret-reaper
 
-~[secret-reaper banner](secret-reaper.jpg)
+![secret-reaper banner](secret-reaper.jpg)
 
 **Zero-dependency secret & credential leak scanner in pure Python.**  
 Part of the **Reaper Suite** — fast, stdlib-only CLI guardrails for developers and AI coding agents.
